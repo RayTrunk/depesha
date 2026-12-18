@@ -171,6 +171,9 @@ fn core(cfg: &Config) -> Decls {
     decl::<crate::extensions::Preview>(cfg, &mut out);
     decl::<crate::extensions::Previous>(cfg, &mut out);
     decl::<crate::commands::OAuthGrantView>(cfg, &mut out);
+    decl::<crate::langpacks::PackString>(cfg, &mut out);
+    decl::<crate::langpacks::LanguagePack>(cfg, &mut out);
+    decl::<crate::langpacks::LanguagePackInfo>(cfg, &mut out);
     out
 }
 
